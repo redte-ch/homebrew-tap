@@ -1,25 +1,25 @@
 class Tspure < Formula
   desc "TypeScript minus minus: a pure subset of TypeScript for typed data and functions"
   homepage "https://github.com/redte-ch/tspure#readme"
-  version "0.1.1"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/redte-ch/tspure/releases/download/v0.1.1/tspure-aarch64-apple-darwin.tar.xz"
-      sha256 "e0a527db2c2d4ec1adfea5ae7a2f3365437eda9876325ced4b2a1b494dc3d69c"
+      url "https://github.com/redte-ch/tspure/releases/download/v0.2.0/tspure-aarch64-apple-darwin.tar.xz"
+      sha256 "5c541e690f908907e11529ec3e42a3cb3feb8b04c78c3012cfebdffe97c7b8fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/redte-ch/tspure/releases/download/v0.1.1/tspure-x86_64-apple-darwin.tar.xz"
-      sha256 "5a166bd803929b910d7db8e7ca61f789f6d0f23e33388f4f0126709f667d6e3f"
+      url "https://github.com/redte-ch/tspure/releases/download/v0.2.0/tspure-x86_64-apple-darwin.tar.xz"
+      sha256 "56aa545bed8f590ac6621bd9786f917bb992182f5bd5caae6a0f8619c1c93f52"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/redte-ch/tspure/releases/download/v0.1.1/tspure-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4538e13e0407e9bfb3111621c9d78a9764b327983b762742b80ae0c900ee8f3f"
+      url "https://github.com/redte-ch/tspure/releases/download/v0.2.0/tspure-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8f7f17cefc902e2f9f75eec2499ed41fa3aa58d33071f954886b4db8a9502c15"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/redte-ch/tspure/releases/download/v0.1.1/tspure-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6a496843cad19570195d6117211f7068e8a4ebb6d74ed32ae4275937834d6b87"
+      url "https://github.com/redte-ch/tspure/releases/download/v0.2.0/tspure-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c6b42815fa20b4efbc3c552796644dc22d6f10b44d8ba6a2c8ae0175523bc9ae"
     end
   end
   license "MIT"
